@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Annuaire · Dahira Nourou Dareyni Touba Gorom1</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="annuaire.js" defer></script>
+</head>
+<body>
+  <header><img src="banniere-dahira.jpeg" alt="Dahira Nourou Dareyni Touba Gorom1"></header>
+  <main>
+    <p class="eyebrow">TOUBA GOROM1</p>
+    <h1>Annuaire des membres</h1>
+    <p>Retrouve les membres et leurs statuts.</p>
+    <section>
+      <label for="search">Rechercher un nom</label>
+      <input id="search" type="search" placeholder="Saisis un nom…">
+      <label for="status">Filtrer par statut</label>
+      <select id="status">
+        <option value="">Tous les statuts</option>
+        <option>DJEUWRINE</option>
+        <option>MEMBRE AUDIO VISUEELLE</option>
+        <option>MEMBRE CULTURELLE</option>
+        <option>MEMBRE SIMPLE</option>
+      </select>
+      <p id="notice" role="status">Chargement…</p>
+      <ul id="members"></ul>
+    </section>
+  </main>
+  <footer>DAHIRA NOUROU DAREYNI · TOUBA GOROM1</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f6f1; color: #19372a; font-family: "Segoe UI", Arial, sans-serif; }
+header { background: #0d9955; padding: 12px; border-bottom: 4px solid #087443; }
+header img { display: block; width: min(100%, 620px); height: auto; margin: auto; border-radius: 8px; }
+main { max-width: 900px; margin: auto; padding: 28px 18px; }
+.eyebrow { color: #187344; font-weight: 700; letter-spacing: .15em; font-size: 12px; margin: 0; }
+h1 { font: bold clamp(30px, 5vw, 46px) Georgia, serif; color: #12613b; margin: 8px 0; }
+section { background: white; border: 1px solid #d8e5d9; border-radius: 16px; padding: clamp(18px, 4vw, 30px); margin-top: 22px; }
+label { display: block; font-weight: 600; margin: 12px 0 6px; }
+input, select { width: 100%; font: inherit; color: inherit; padding: 12px; border: 1px solid #b8cbbd; border-radius: 9px; background: #fbfdfb; }
+ul { list-style: none; padding: 0; display: grid; gap: 10px; }
+li { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: #f8fbf8; padding: 15px; border: 1px solid #dce8dd; border-radius: 10px; overflow-wrap: anywhere; }
+li span { color: #185f3a; background: #e1f0e4; padding: 5px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+footer { text-align: center; color: #506658; font-size: 11px; padding: 18px; }
